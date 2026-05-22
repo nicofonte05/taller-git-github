@@ -1,0 +1,5 @@
+Mi primera práctica con Git y GitHub.
+Nombre: Nicolas
+Curso: Aplicaciones Open Source
+Fecha: 2026
+Estoy aprendiendo a usar control de versiones.
